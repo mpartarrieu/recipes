@@ -45,11 +45,11 @@ class Home extends Component
         }
 
         return view('livewire.web.home')
-                    ->extends('layouts.app')
-                    ->with([
-                        'recipes' => $query->paginate(12),
-                        'selectedIngredients' => collect($this->ingredients)->whereIn('id', Arr::get($this->filters, 'ingredients', []))->values(),
-                    ]);
+            ->extends('layouts.app')
+            ->with([
+                'recipes' => $query->paginate(12),
+                'selectedIngredients' => collect($this->ingredients)->whereIn('id', Arr::get($this->filters, 'ingredients', []))->values(),
+            ]);
     }
 
     public function updated(string $field, mixed $value)

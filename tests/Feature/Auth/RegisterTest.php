@@ -3,21 +3,21 @@
 namespace Tests\Feature\Auth;
 
 use App\Models\User;
-use Tests\TestCase;
-use Livewire\Livewire;
 use Illuminate\Auth\Events\Registered;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Route;
+use Livewire\Livewire;
 use PHPUnit\Framework\Attributes\Test;
+use Tests\TestCase;
 
 class RegisterTest extends TestCase
 {
     use RefreshDatabase;
 
     #[Test]
-    function registration_page_contains_livewire_component()
+    public function registration_page_contains_livewire_component()
     {
         if (! Route::has('register')) {
             $this->assertTrue(true);
@@ -105,7 +105,7 @@ class RegisterTest extends TestCase
     }
 
     #[Test]
-    function see_email_hasnt_already_been_taken_validation_message_as_user_types()
+    public function see_email_hasnt_already_been_taken_validation_message_as_user_types()
     {
         User::factory()->create(['email' => 'tallstack@example.com']);
 
@@ -128,7 +128,7 @@ class RegisterTest extends TestCase
     }
 
     #[Test]
-    function password_is_minimum_of_eight_characters()
+    public function password_is_minimum_of_eight_characters()
     {
         Livewire::test('auth.register')
             ->set('password', 'secret')
@@ -138,7 +138,7 @@ class RegisterTest extends TestCase
     }
 
     #[Test]
-    function password_matches_password_confirmation()
+    public function password_matches_password_confirmation()
     {
         Livewire::test('auth.register')
             ->set('email', 'tallstack@example.com')

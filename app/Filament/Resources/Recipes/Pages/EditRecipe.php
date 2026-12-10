@@ -2,11 +2,10 @@
 
 namespace App\Filament\Resources\Recipes\Pages;
 
+use App\Filament\Resources\Recipes\Recipes\RecipeResource;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\ForceDeleteAction;
 use Filament\Actions\RestoreAction;
-use App\Filament\Resources\Recipes\Recipes\RecipeResource;
-use Filament\Actions;
 use Filament\Resources\Pages\EditRecord;
 
 class EditRecipe extends EditRecord

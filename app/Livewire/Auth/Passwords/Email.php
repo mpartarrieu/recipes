@@ -3,8 +3,8 @@
 namespace App\Livewire\Auth\Passwords;
 
 use Illuminate\Contracts\Auth\PasswordBroker;
-use Livewire\Component;
 use Illuminate\Support\Facades\Password;
+use Livewire\Component;
 
 class Email extends Component
 {

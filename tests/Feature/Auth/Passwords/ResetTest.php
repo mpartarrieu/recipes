@@ -121,7 +121,7 @@ class ResetTest extends TestCase
     }
 
     #[Test]
-    function password_matches_password_confirmation()
+    public function password_matches_password_confirmation()
     {
         Livewire::test('auth.passwords.reset', [
             'token' => Str::random(16),

@@ -31,7 +31,6 @@ Route::controller(RecipesController::class)->group(function () {
         ->name('recipe');
 });
 
-
 /**
  * Home
  */
@@ -47,8 +46,7 @@ Route::livewire('login', Login::class)
 
 /**
  * Register
- *
-*/
+ */
 /*
 Route::livewire('register', Register::class)
     ->middleware('guest')
